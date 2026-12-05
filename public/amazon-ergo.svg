@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Amazon Ergo</title><desc id="d">A simplified mixture-of-experts diagram showing selected experts routing tokens through an AI model.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172638"/><stop offset="1" stop-color="#273d50"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="79" font-size="46" font-weight="700" fill="#f5f8fc">Amazon Ergo</text>
+<text x="50" y="116" font-size="22" fill="#b6c7d8">Mixture of Experts</text>
+<path d="M48 141H752" stroke="#54667b" stroke-width="1.5"/>
+<g fill="none" stroke-linecap="round" stroke-width="3">
+<path d="M174 268H263M387 268L448 184M387 268L448 240M387 268L448 296M387 268L448 352" stroke="#52677c"/>
+<path d="M540 184L627 268M540 240L627 268M540 296L627 268M540 352L627 268" stroke="#52677c"/>
+<path d="M174 268H263M387 268L448 240M387 268L448 352M540 240L627 268M540 352L627 268" stroke="#ffb65a" stroke-width="4"/>
+</g>
+<rect x="48" y="238" width="126" height="60" rx="12" fill="#31465c" stroke="#8ca2b9"/>
+<text x="111" y="274" text-anchor="middle" font-size="19" fill="#f5f8fc">Token</text>
+<rect x="263" y="238" width="124" height="60" rx="12" fill="#31465c" stroke="#ffb65a" stroke-width="2"/>
+<text x="325" y="274" text-anchor="middle" font-size="19" fill="#f5f8fc">Router</text>
+<g fill="#31465c" stroke="#71859a"><rect x="448" y="162" width="92" height="44" rx="9"/><rect x="448" y="274" width="92" height="44" rx="9"/></g>
+<g fill="#a95f17" stroke="#ffb65a" stroke-width="2"><rect x="448" y="218" width="92" height="44" rx="9"/><rect x="448" y="330" width="92" height="44" rx="9"/></g>
+<g text-anchor="middle" font-size="17" fill="#f5f8fc"><text x="494" y="190">Expert</text><text x="494" y="246">Expert</text><text x="494" y="302">Expert</text><text x="494" y="358">Expert</text></g>
+<rect x="627" y="238" width="125" height="60" rx="12" fill="#31465c" stroke="#ffb65a" stroke-width="2"/>
+<text x="689.5" y="274" text-anchor="middle" font-size="19" fill="#f5f8fc">Output</text>
+<text x="400" y="417" text-anchor="middle" font-size="19" fill="#b6c7d8">1.1T total parameters • 55B active per token</text>
+</g></svg>
