@@ -6,9 +6,20 @@ Prioritized future work. Move an item to `NOW.md` when it becomes active; move i
 
 ## Prioritized tasks
 
-### P1 — Establish quality gates
+### P0 — Blog V2 migration plan
 
-- Add CI/CD quality gates around the existing build and deployment workflow.
+1. Evaluate open-source Next.js templates against the existing site and the platform goals; do not install one before approval.
+2. Freeze a manifest of articles, dates, URLs, images, portfolio content, assets, and current route behavior.
+3. Scaffold the selected template with Next.js, React, TypeScript, Tailwind CSS, and MDX.
+4. Port content and route compatibility before adding new learning-platform features.
+5. Introduce UI-independent question data and simulation logic.
+6. Add blog, portfolio, playground, and practice surfaces incrementally.
+7. Add review questions, quizzes, learning paths, progress tracking, and spaced repetition only after the foundation is stable.
+8. Validate static GitHub Pages output, preservation invariants, accessibility, performance, and CI evidence before merge.
+
+### P1 — Expand quality validation
+
+- Extend the CI build gate with automated testing when the test surface exists.
 - Preserve existing content and URLs while making site changes; add checks where practical.
 - Add automated testing, accessibility validation, and performance validation with reviewable evidence.
 

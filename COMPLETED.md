@@ -10,3 +10,8 @@ Concise, verified history. Keep active and future work in `NOW.md` or `WORKLOG.m
 - 2026-12-06 — Recorded selected community skill references as principles and evaluation material without installing them.
 - 2026-12-06 — Created development branch `codex/refine-agent-workspace`.
 - 2026-12-06 — Verified the existing site build: 160 pages generated successfully, with only existing Browserslist and RSS warnings.
+- 2026-12-06 — Committed and pushed the agent-workspace baseline as `c5d1004` on `codex/refine-agent-workspace`.
+- 2026-12-06 — Created `website-v2` from that pushed baseline.
+- 2026-12-06 — Recorded the existing content, routes, assets, functionality, and build/deployment configuration in `NOW.md`.
+- 2026-12-06 — Added a lightweight CI quality gate for locked dependency installation and static builds on pushes and pull requests.
+- 2026-12-06 — Verified the existing Astro build on `website-v2`: 160 pages generated successfully; known Browserslist and RSS warnings remain.

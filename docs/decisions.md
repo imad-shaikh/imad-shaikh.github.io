@@ -17,6 +17,13 @@ Short, durable decisions for the blog agent workspace. The three root status fil
 | D-011 | Approved | Make reusable cross-project skills an established goal, preferring existing skills before custom creation. | Reuse reduces maintenance and skill sprawl. Create a custom skill only after a repeated, documented gap remains. |
 | D-012 | Approved | Use native Codex capabilities by default, one agent for routine work, and delegation only when independent work or review provides meaningful value. | Keeps the workflow simple and uses the platform’s built-in capabilities before adding orchestration. Revisit if repeated work shows a clear need. |
 | D-013 | Approved | Treat the selected community skill references as principles and evaluation material, not installed dependencies. | Avoids installing entire collections, global changes, and mandatory multi-stage workflows for simple tasks. |
+| D-014 | Approved | Migrate the existing site to Next.js with React, TypeScript, Tailwind CSS, and MDX. | Blog V2 needs a stronger foundation for interactive learning features. Template selection remains a separate approval gate. |
+| D-015 | Approved | Prefer an existing open-source template; do not select or install one until evaluated and approved. | Reduces UI effort while preserving reviewability and avoids premature commitment. |
+| D-016 | Approved | Expand the site into a static interactive engineering learning platform with blog, portfolio, playground, and practice surfaces. | The platform should grow from preserved content before adding review questions, quizzes, learning paths, progress, or spaced repetition. |
+| D-017 | Approved | Keep question data and simulation logic independent from UI rendering. | Enables reuse across blog, practice, playground, and future learning features. |
+| D-018 | Approved | Retain free static GitHub Pages hosting initially with no paid services or runtime backend. | Keeps operational cost and infrastructure scope low during migration. |
+| D-019 | Approved | Preserve existing articles, publication dates, URLs, images, portfolio content, and assets. | Migration success requires compatibility with the current public site and content history. |
+| D-020 | Implemented | Use `website-v2` for migration work while keeping `main` and the live deployment untouched until merge approval. | Isolates migration risk and supports frequent verified commits and pushes. |
 
 ## Log format
 
