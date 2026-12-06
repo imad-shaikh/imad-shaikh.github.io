@@ -6,5 +6,7 @@ Concise, verified history. Keep active and future work in `NOW.md` or `WORKLOG.m
 - 2026-12-06 — Researched established agentic coding workflows and preserved the research outside the repository’s permanent documentation.
 - 2026-12-06 — Created the lean agent workspace: root status files, `docs/decisions.md`, and concise `AGENTS.md` guidance.
 - 2026-12-06 — Tracked the sanitized `AGENTS.md` in Git while keeping private instructions outside the repository.
+- 2026-12-06 — Established native Codex defaults: one agent for routine work, meaningful-value delegation only, no custom agent roles, and existing skills before custom implementations.
+- 2026-12-06 — Recorded selected community skill references as principles and evaluation material without installing them.
 - 2026-12-06 — Created development branch `codex/refine-agent-workspace`.
 - 2026-12-06 — Verified the existing site build: 160 pages generated successfully, with only existing Browserslist and RSS warnings.

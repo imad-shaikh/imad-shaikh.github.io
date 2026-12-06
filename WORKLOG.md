@@ -27,6 +27,7 @@ Prioritized future work. Move an item to `NOW.md` when it becomes active; move i
 
 - Maintain a small reusable skill layer as an established cross-project goal.
 - Prefer adopting existing skills; create custom skills only after a repeated gap is demonstrated.
+- Use the selected references in `docs/decisions.md` as principles and evaluation material; do not install entire collections.
 
 ## Deferred ideas
 

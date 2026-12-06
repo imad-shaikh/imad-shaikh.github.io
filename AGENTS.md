@@ -23,6 +23,14 @@ This is a public Astro portfolio and blog. Keep changes small, reviewable, and s
 - Remove stale or redundant statements when updating a source of truth.
 - Keep durable rules here; keep one-off plans in the task conversation.
 
+## Agent and skill defaults
+
+- Use native Codex capabilities first. Use one agent for routine work; delegate only when independent work or review provides meaningful value.
+- Do not create custom agent roles yet. Prefer existing skills over custom implementations.
+- Use systematic debugging, appropriate verification before completion, behavior-focused testing, prototypes, and occasional retrospectives as principles—not mandatory multi-stage workflows for simple tasks.
+- Use OpenAI’s Build Web Apps and GitHub plugins when relevant.
+- The selected community references are recorded in `docs/decisions.md`; do not install entire collections or install anything globally.
+
 ## Decisions and verification
 
 - `Brainstorm` means an idea with no commitment. `Proposed` means a candidate decision awaiting approval. `Approved` means scope or behavior is authorized. `Implemented` means approved work is complete and verified. `Deferred` means intentionally not active.

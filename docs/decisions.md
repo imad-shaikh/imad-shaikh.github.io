@@ -15,6 +15,8 @@ Short, durable decisions for the blog agent workspace. The three root status fil
 | D-009 | Approved | Keep workflow research outside the blog repository’s permanent project documentation. | It remains useful reference material without adding default agent context or public documentation bloat. |
 | D-010 | Implemented | Persist project instructions by tracking a sanitized `AGENTS.md` and keeping private instructions in user-level Codex configuration. | The prior `.gitignore` entry was added in commit `9729cc5` without explanation; removing it keeps public instructions cloneable without exposing private notes. |
 | D-011 | Approved | Make reusable cross-project skills an established goal, preferring existing skills before custom creation. | Reuse reduces maintenance and skill sprawl. Create a custom skill only after a repeated, documented gap remains. |
+| D-012 | Approved | Use native Codex capabilities by default, one agent for routine work, and delegation only when independent work or review provides meaningful value. | Keeps the workflow simple and uses the platform’s built-in capabilities before adding orchestration. Revisit if repeated work shows a clear need. |
+| D-013 | Approved | Treat the selected community skill references as principles and evaluation material, not installed dependencies. | Avoids installing entire collections, global changes, and mandatory multi-stage workflows for simple tasks. |
 
 ## Log format
 
@@ -27,3 +29,11 @@ Add one row only when a choice, constraint, or status change will affect future 
 - `Approved` — scope or behavior is authorized.
 - `Implemented` — approved work is complete and verified.
 - `Deferred` — intentionally not active.
+
+## Selected skill references
+
+- [Systematic debugging](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging)
+- [Verification before completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion)
+- [TDD](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd)
+- [Prototype](https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype)
+- [Retro](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro)
