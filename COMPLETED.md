@@ -15,3 +15,4 @@ Concise, verified history. Keep active and future work in `NOW.md` or `WORKLOG.m
 - 2026-12-06 — Recorded the existing content, routes, assets, functionality, and build/deployment configuration in `NOW.md`.
 - 2026-12-06 — Added a lightweight CI quality gate for locked dependency installation and static builds on pushes and pull requests.
 - 2026-12-06 — Verified the existing Astro build on `website-v2`: 160 pages generated successfully; known Browserslist and RSS warnings remain.
+- 2026-12-06 — Recorded the approved Blog V2 brand, product-surface, architecture, learning-module, and future capability requirements without implementing them.

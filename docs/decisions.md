@@ -24,6 +24,9 @@ Short, durable decisions for the blog agent workspace. The three root status fil
 | D-018 | Approved | Retain free static GitHub Pages hosting initially with no paid services or runtime backend. | Keeps operational cost and infrastructure scope low during migration. |
 | D-019 | Approved | Preserve existing articles, publication dates, URLs, images, portfolio content, and assets. | Migration success requires compatibility with the current public site and content history. |
 | D-020 | Implemented | Use `website-v2` for migration work while keeping `main` and the live deployment untouched until merge approval. | Isolates migration risk and supports frequent verified commits and pushes. |
+| D-021 | Approved | Give the educational platform its own brand identity while keeping the personal homepage a professional portfolio. | Articles should feel editorial; Practice and Playground should feel application-like. Brand name and visual identity remain TBD, and future social accounts should use the platform brand. |
+| D-022 | Approved | Keep Blog V2 in one Next.js application and repository initially, with centralized brand configuration, stable content IDs, and a future split seam. | Preserves simplicity now without blocking later separation of the educational platform. |
+| D-023 | Approved | Make one complete learning module—article, interactive simulation, and review questions—the first major educational milestone. | It validates the core learning loop before broader challenges, question banks, progress, spaced repetition, and analytics. |
 
 ## Log format
 
