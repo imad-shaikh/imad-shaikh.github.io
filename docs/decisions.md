@@ -27,6 +27,8 @@ Short, durable decisions for the blog agent workspace. The three root status fil
 | D-021 | Approved | Give the educational platform its own brand identity while keeping the personal homepage a professional portfolio. | Articles should feel editorial; Practice and Playground should feel application-like. Brand name and visual identity remain TBD, and future social accounts should use the platform brand. |
 | D-022 | Approved | Keep Blog V2 in one Next.js application and repository initially, with centralized brand configuration, stable content IDs, and a future split seam. | Preserves simplicity now without blocking later separation of the educational platform. |
 | D-023 | Approved | Make one complete learning module—article, interactive simulation, and review questions—the first major educational milestone. | It validates the core learning loop before broader challenges, question banks, progress, spaced repetition, and analytics. |
+| D-024 | Implemented | Move Blog V2 implementation into the separate public `learning-platform` repository with independent Git history, CI, and static hosting. | Keeps this Astro portfolio and its production deployment independently maintainable. |
+| D-025 | Implemented | Transfer only reusable educational/public material to `learning-platform`; retain personal portfolio, profile, contact, store, and unrelated site content here. | Preserves the public/private boundary and avoids importing unrelated personal-site history. |
 
 ## Log format
 

@@ -16,3 +16,6 @@ Concise, verified history. Keep active and future work in `NOW.md` or `WORKLOG.m
 - 2026-12-06 — Added a lightweight CI quality gate for locked dependency installation and static builds on pushes and pull requests.
 - 2026-12-06 — Verified the existing Astro build on `website-v2`: 160 pages generated successfully; known Browserslist and RSS warnings remain.
 - 2026-12-06 — Recorded the approved Blog V2 brand, product-surface, architecture, learning-module, and future capability requirements without implementing them.
+- 2026-12-06 — Created the separate public `learning-platform` repository with fresh Git history for Blog V2.
+- 2026-12-06 — Transferred only reusable educational content, public planning material, and referenced educational assets; personal portfolio and contact material stayed here.
+- 2026-12-06 — Established independent Next.js static-export CI and GitHub Pages workflows in `learning-platform` while preserving this Astro repository and deployment.
