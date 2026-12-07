@@ -1,0 +1,34 @@
+---
+const website = "https://imad-shaikh.github.io/learning-platform/";
+const repository = "https://github.com/imad-shaikh/learning-platform";
+---
+
+<article class="rounded-lg bg-base-100 hover:shadow-xl transition ease-in-out">
+  <div class="hero-content flex-col md:flex-row items-start md:items-center">
+    <img
+      src="/stackwise-logo.svg"
+      alt="Stackwise logo"
+      width="96"
+      height="96"
+      class="w-20 md:w-24 shrink-0 rounded-lg"
+    />
+    <div class="grow w-full min-w-0">
+      <h2 class="text-xl font-bold">Stackwise — Interactive CS Learning Platform</h2>
+      <p class="py-1 text-1xl">
+        Stackwise combines technical articles, interactive engineering simulations, and review questions
+        to help students and developers learn computer science through experimentation.
+        Built with Next.js, React, and TypeScript, its first learning module explores load balancing
+        through a deterministic simulation and hands-on practice.
+      </p>
+      <p class="text-sm opacity-80 py-1">Next.js · React · TypeScript · Tailwind CSS · MDX</p>
+      <div class="flex flex-wrap gap-2 mt-2">
+        <a href={website} target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+          Visit Stackwise
+        </a>
+        <a href={repository} target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+          Source code
+        </a>
+      </div>
+    </div>
+  </div>
+</article>
