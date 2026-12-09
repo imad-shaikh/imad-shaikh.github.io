@@ -14,9 +14,11 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
       subtitle="University Park, PA | Bachelor of Science in Computer Engineering | Expected May 2028"
     >
       <ul class="list-disc pl-5 space-y-1">
-        <li>GPA: 3.87</li>
+        <li>GPA: 3.88</li>
         <li>Minors: Cybersecurity Computational Foundations and Mathematics</li>
-        <li>Dean's List: 5/5 semesters</li>
+        <li>Dean’s List: 4/4 semesters</li>
+        <li>Relevant Coursework: Communication Networks, Computer Architecture, Systems Programming, Data Structures</li>
+        <li>Clubs: Leadership Academy, Machine Learning, Cloud Computing, IEEE, HackPSU, Table Tennis, Chess, SASA</li>
       </ul>
     </TimeLineElement>
   </div>
@@ -28,24 +30,24 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
   <div class="time-line-container mb-10">
     <TimeLineElement
       title="Amazon"
-      subtitle="Incoming Software Development Engineer Intern | Seattle, WA | Aug 2026 - Dec 2026"
-    />
-    <TimeLineElement
-      title="Poulta, Inc"
-      subtitle="Incoming Software Engineer Intern | Remote | Jun 2026 - Present"
+      subtitle="Software Development Engineer Intern | Seattle, WA | Aug 2026 - Dec 2026"
     >
       <ul class="list-disc pl-5 space-y-1">
-        <li>Optimizing a C-based computer vision pipeline on a Linux edge device running a regression-based ML model</li>
-        <li>Developing agentic AI workflows that integrate computer vision and IoT signals for real-time monitoring</li>
+        <li>Designed and built an end-to-end full-stack feature for Amazon One Medical using React and TypeScript to streamline patient workflows and reduce friction responsible for 22% patient drop-off, affecting 8,400 users/month</li>
+        <li>Architected a reusable Java microservice to centralize business logic, orchestrate downstream service integrations, and manage persistent state in DynamoDB, deployed on AWS ECS Fargate using CDK with autoscaling and CI/CD</li>
+        <li>Developed authenticated MCP tools using Amazon Bedrock AgentCore Gateway to integrate a healthcare AI agent with backend workflows, render interactive chat cards via component descriptors, and provide prompt-based fallbacks</li>
+        <li>Reduced cross-service request latency from 4.3s to 1.6s through request batching and parallelization of service calls</li>
+        <li>Built fault-tolerant, asynchronous workflows using AWS SNS and SQS to prevent patients from repeating actions</li>
+        <li>Led cross-functional collaboration with Product and AppSec on requirements, threat modeling, and security reviews</li>
       </ul>
     </TimeLineElement>
     <TimeLineElement
-      title="Handshake"
-      subtitle="Handshake AI Fellow | Remote | Mar 2026 - Present"
+      title="Poulta, Inc."
+      subtitle="Software Engineer Intern | Remote | Jun 2026 - Jul 2026"
     >
       <ul class="list-disc pl-5 space-y-1">
-        <li>Reimplemented software fixes across 50+ open-source repos using Docker and GitHub Actions validation workflows</li>
-        <li>Built regression tests, targeted test runners, and AI evaluation prompts to verify bug fixes and prevent regressions</li>
+        <li>Developed agentic AI workflows using LangGraph to guide customers through data uploads and configure personalized SMS alerts and reminders, automating multi-step onboarding and notification setup</li>
+        <li>Built regression models and financial dashboards using Python, Pandas, and scikit-learn to forecast revenue and customer acquisition, achieving 0.90 R² on historical holdout data</li>
       </ul>
     </TimeLineElement>
     <TimeLineElement
@@ -55,7 +57,7 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
       <ul class="list-disc pl-5 space-y-1">
         <li>Developed embedded control software across 5+ microprocessor-based PLC systems used in industrial automation</li>
         <li>Implemented C++ utilities to monitor controller communication across 12+ devices and diagnose runtime faults</li>
-        <li>Built a Python-based log analysis system to process 1,000+ runtime logs, reducing fault isolation time by about 50%</li>
+        <li>Built a Python-based log analysis system to process 1,000+ runtime logs, reducing fault isolation time by ~50%</li>
       </ul>
     </TimeLineElement>
   </div>
@@ -66,14 +68,50 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 
   <div class="time-line-container mb-10">
     <TimeLineElement
-      title="LLM Agent Security & Prompt Injection Defense"
+      title="LLM Agent Security &amp; Prompt Injection Defense"
       subtitle="Team Lead | University Park, PA | Feb 2026 - Present"
     >
       <ul class="list-disc pl-5 space-y-1">
-        <li>Researching LLM agent security and prompt injection defense across 5+ tool-using agentic systems workflows</li>
+        <li>Researching LLM agent security and prompt injection defenses across 5+ tool-using agent workflows</li>
         <li>Building agentic AI testbeds with LangGraph, OpenAI SDK, RAG pipelines, vector search, and adversarial datasets</li>
         <li>Simulating 100+ direct and indirect prompt injection attacks targeting retrieval, tool use, and instruction hierarchy</li>
       </ul>
     </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Projects</div>
+  </div>
+
+  <div class="time-line-container mb-10">
+    <TimeLineElement
+      title="AURUM | Financial Document Intelligence Platform"
+      subtitle=""
+    >
+      <ul class="list-disc pl-5 space-y-1">
+        <li>Built a financial intelligence platform with Next.js, FastAPI, and PostgreSQL for document ingestion and management</li>
+        <li>Engineered a citation-grounded RAG pipeline using Gemini and Qdrant, with metadata filtering and source validation</li>
+      </ul>
+    </TimeLineElement>
+    <TimeLineElement
+      title="Security Console Dashboard &amp; Intrusion Detection System"
+      subtitle=""
+    >
+      <ul class="list-disc pl-5 space-y-1">
+        <li>Built a FastAPI-based security console on a self-hosted Linux server with SSH-only network controls</li>
+        <li>Implemented a persistent SSH IDS using SHA-256, SQLite, and a React dashboard to display alerts, metrics, and attacks</li>
+      </ul>
+    </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Technical Skills</div>
+  </div>
+  <div class="mb-10 space-y-3">
+    <p><strong>Programming Languages:</strong> Python, Java, C, C++, TypeScript, JavaScript, SQL, Bash, Verilog, Assembly</p>
+    <p><strong>Frameworks &amp; APIs:</strong> React, Next.js, FastAPI, Node.js, Flask, LangChain, LangGraph, REST, GraphQL</p>
+    <p><strong>ML &amp; Data:</strong> PyTorch, scikit-learn, Pandas, NumPy, SciPy, Matplotlib, OpenCV, PostgreSQL, Qdrant, SQLite</p>
+    <p><strong>Cloud &amp; Infra:</strong> AWS (ECS, DynamoDB, Lambda, SNS, SQS, VPC, ALB, IAM, CloudWatch, CDK, Bedrock AgentCore)</p>
+    <p><strong>Tools:</strong> Git, Docker, CI/CD, Linux, VS Code, Claude, Cursor, Codex, Altium, Oscilloscope, Logic Analyzers, Agile/Scrum</p>
   </div>
 </BaseLayout>
