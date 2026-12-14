@@ -10,7 +10,7 @@ const last_posts = posts.slice(0, 3);
 ---
 
 <BaseLayout sideBarActiveItemID="home">
-  <div class="pb-12 mt-5">
+  <div class="pb-6 mt-5">
     <div class="text-xl py-1">Hey there 👋</div>
     <div class="text-5xl font-bold">I'm Imad Shaikh</div>
     <div class="text-3xl py-3 font-bold">Computer Engineering Student</div>
@@ -26,6 +26,30 @@ const last_posts = posts.slice(0, 3);
       <a href="tel:+14103025500" class="link link-hover">+1 (410) 302-5500</a>
     </div>
   </div>
+
+  <section aria-labelledby="stkwise-title" class="mb-12 rounded-box border border-base-content/15 bg-base-200 px-6 py-9 text-base-content sm:px-10 sm:py-12 lg:px-12 lg:py-14">
+    <span class="inline-flex items-center gap-2 text-sm font-medium text-base-content/85">
+      <span class="h-2 w-2 rounded-full bg-primary" aria-hidden="true"></span>
+      In development
+    </span>
+
+    <h1 id="stkwise-title" class="mt-4 text-[clamp(3.75rem,9vw,7rem)] font-bold leading-none tracking-[-0.035em]">
+      stkwise<span class="text-primary" aria-hidden="true">.</span>
+    </h1>
+    <p class="mt-5 max-w-[57ch] text-pretty text-base leading-relaxed text-base-content/85 sm:text-lg">
+      I’m building a computer science learning platform with lessons, interactive simulations, and practice questions.
+      I’ll cover system design, machine learning, data structures and algorithms, and applied AI.
+    </p>
+
+    <div class="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2">
+      <a href="https://imad-shaikh.github.io/learning-platform/" class="btn btn-primary min-h-11 px-5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+        Visit stkwise <span aria-hidden="true">↗</span>
+      </a>
+      <a href="https://github.com/imad-shaikh/learning-platform" class="link inline-flex min-h-11 items-center rounded-sm text-sm font-medium text-base-content underline-offset-4 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+        Source code
+      </a>
+    </div>
+  </section>
 
   <div>
     <div class="text-3xl w-full font-bold mb-2">Featured Projects {"</>"}</div>
