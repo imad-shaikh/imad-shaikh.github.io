@@ -10,7 +10,7 @@ const last_posts = posts.slice(0, 3);
 ---
 
 <BaseLayout sideBarActiveItemID="home">
-  <div class="pb-12 mt-5">
+  <div class="pb-6 mt-5">
     <div class="text-xl py-1">Hey there 👋</div>
     <div class="text-5xl font-bold">I'm Imad Shaikh</div>
     <div class="text-3xl py-3 font-bold">Computer Engineering Student</div>
@@ -26,6 +26,49 @@ const last_posts = posts.slice(0, 3);
       <a href="tel:+14103025500" class="link link-hover">+1 (410) 302-5500</a>
     </div>
   </div>
+
+  <section aria-labelledby="stkwise-title" class="relative isolate overflow-hidden rounded-2xl border border-[#38514b] bg-[#111d1b] text-[#f0f4ef] mb-12 p-6 sm:p-9 lg:p-10">
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10" style="background: radial-gradient(ellipse at 100% 0%, #25423b 0%, transparent 65%);"></div>
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mb-7">
+      <span class="text-xs uppercase tracking-widest font-semibold text-[#a8c2b8]">Flagship project</span>
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#b88e61]/40 px-3 py-1 text-xs font-medium text-[#e8bb88]">
+        <span class="h-2 w-2 rounded-full bg-[#e8bb88]" aria-hidden="true"></span>
+        In development
+      </span>
+    </div>
+    <div class="grid gap-8 md:grid-cols-[1.35fr_1fr] md:items-center">
+      <div>
+        <h1 id="stkwise-title" class="text-5xl sm:text-6xl font-bold tracking-tight">stkwise<span class="text-[#e8bb88]">.</span></h1>
+        <p class="mt-4 text-xl sm:text-2xl font-semibold leading-snug">Computer science, made interactive.</p>
+        <p class="mt-4 text-base sm:text-lg leading-relaxed text-[#b9cbc4]">
+          I'm building a learning platform that brings together technical lessons, interactive simulations, and hands-on practice to help students build a deeper understanding of computer science.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+          <a href="https://imad-shaikh.github.io/learning-platform/" class="inline-flex items-center justify-center gap-3 rounded-lg bg-[#a9d9bd] px-5 py-3 font-bold text-[#10251b] hover:bg-[#c6e9d5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a9d9bd]">
+            Explore stkwise <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://github.com/imad-shaikh/learning-platform" class="inline-flex items-center justify-center gap-2 rounded-lg border border-[#59746a] px-5 py-3 font-medium hover:bg-[#29443b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a9d9bd]">
+            Source code <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="hidden sm:flex flex-col gap-2" aria-hidden="true">
+        <div class="text-xs uppercase tracking-widest text-[#a8c2b8] mb-2">The learning experience</div>
+        <div class="flex items-center gap-4 rounded-xl border border-[#46645a] bg-[#20332e] px-4 py-4">
+          <span class="font-mono text-sm text-[#a9d9bd]">01</span><div><div class="font-semibold text-lg">Learn</div><div class="text-sm text-[#b9cbc4]">Understand the concepts</div></div>
+        </div>
+        <div class="flex items-center gap-4 rounded-xl border border-[#46645a] bg-[#20332e] px-4 py-4">
+          <span class="font-mono text-sm text-[#a9d9bd]">02</span><div><div class="font-semibold text-lg">Experiment</div><div class="text-sm text-[#b9cbc4]">Explore interactive models</div></div>
+        </div>
+        <div class="flex items-center gap-4 rounded-xl border border-[#46645a] bg-[#20332e] px-4 py-4">
+          <span class="font-mono text-sm text-[#a9d9bd]">03</span><div><div class="font-semibold text-lg">Practice</div><div class="text-sm text-[#b9cbc4]">Apply what you've learned</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-8 flex flex-wrap gap-x-4 gap-y-2 border-t border-[#38514b] pt-5 text-sm text-[#a8c2b8]">
+      <span>Next.js</span><span>React</span><span>TypeScript</span><span>Interactive simulations</span>
+    </div>
+  </section>
 
   <div>
     <div class="text-3xl w-full font-bold mb-2">Featured Projects {"</>"}</div>
